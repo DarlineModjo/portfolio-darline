@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/portfolio-darline/static/css/main.e6c13ad2.css",
+    "main.js": "/portfolio-darline/static/js/main.52271d95.js",
+    "static/js/453.0527ac14.chunk.js": "/portfolio-darline/static/js/453.0527ac14.chunk.js",
+    "index.html": "/portfolio-darline/index.html",
+    "main.e6c13ad2.css.map": "/portfolio-darline/static/css/main.e6c13ad2.css.map",
+    "main.52271d95.js.map": "/portfolio-darline/static/js/main.52271d95.js.map",
+    "453.0527ac14.chunk.js.map": "/portfolio-darline/static/js/453.0527ac14.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.e6c13ad2.css",
+    "static/js/main.52271d95.js"
+  ]
+}
